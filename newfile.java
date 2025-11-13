@@ -1,3 +1,6 @@
+//Patience Masina 
+//NCE/SCI/186/23
+
 import java.util.Scanner;
 //kulola kuti ogwilitsa ntchito ayankhe mafunso 
 public class Averagecalculator {
